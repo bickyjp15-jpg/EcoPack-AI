@@ -1,0 +1,51 @@
+material_id,material_name,strength,weight_capacity,cost,biodegradability_score,co2_score,recyclability_percentage,category
+1,Thin Paper Wrap,1,5,2,9,2,90,food
+2,Compostable Tissue,1,4,1,10,1,95,food
+3,Light Paper Sleeve,1,6,2,8,2,88,food
+4,Banana Leaf Wrap,1,7,2,9,1,92,food
+5,Starch Film,1,5,3,8,3,85,food
+6,Rice Husk Sheet,1,6,3,9,2,90,food
+7,Soft Paper Mesh,1,4,2,8,2,87,food
+8,Cotton Fiber Wrap,1,6,3,9,2,89,food
+9,Hemp Paper Thin,1,7,3,8,3,86,food
+10,Leaf Fiber Sheet,1,5,2,9,2,91,food
+11,Recycled Newsprint,1,6,2,7,3,88,food
+12,Palm Leaf Wrap,1,7,3,9,2,90,food
+13,Agro Waste Paper,1,6,3,8,3,87,food
+14,Soft Molded Fiber,1,8,3,8,3,85,food
+15,Light Bamboo Sheet,1,9,4,8,3,84,food
+16,Corrugated Cardboard,2,15,4,7,4,85,food
+17,Kraft Paper,2,10,3,8,3,90,food
+18,Sugarcane Bagasse,2,12,4,8,3,85,food
+19,Mushroom Packaging,2,10,6,9,2,80,food
+20,Paper Foam,2,14,5,7,4,75,food
+21,Cornstarch Packaging,2,12,5,7,4,65,food
+22,Bamboo Fiber Packaging,2,22,6,8,3,85,food
+23,Recycled Pulp Board,2,16,5,7,4,78,food
+24,Agro Fiber Board,2,18,6,7,4,80,food
+25,Paper Honeycomb,2,20,6,6,4,70,agricultural
+26,Pressed Fiber Sheet,2,17,5,7,3,82,food
+27,Hybrid Paper Foam,2,19,6,6,4,74,agricultural
+28,Bio Composite Sheet,2,21,6,7,4,76,food
+29,Medium Molded Pulp,2,15,5,8,3,83,food
+30,Natural Fiber Board,2,18,6,7,4,79,food
+31,Thick Kraft Board,2,20,6,6,4,72,agricultural
+32,Recycled Paper Board,2,17,5,7,4,81,food
+33,Fiber Reinforced Paper,2,19,6,6,4,75,agricultural
+34,Molded Pulp Heavy,3,20,5,9,2,95,food
+35,PLA Bioplastic,3,18,6,6,5,60,agricultural
+36,Recycled PET,3,25,7,4,6,70,agricultural
+37,High Density Fiberboard,3,28,7,5,6,68,agricultural
+38,Thick Bamboo Composite,3,30,8,6,5,75,agricultural
+39,Bio Polymer Sheet,3,26,7,6,6,65,agricultural
+40,Reinforced Molded Fiber,3,24,6,7,4,85,food
+41,Hard Paper Composite,3,22,6,6,5,72,agricultural
+42,Multi Layer Bio Board,3,27,7,6,6,70,agricultural
+43,Fiber Plastic Blend,3,29,8,5,7,60,agricultural
+44,Structural Eco Panel,3,32,9,5,7,62,agricultural
+45,Bio Resin Board,3,28,8,6,6,65,agricultural
+46,Heavy Bamboo Panel,3,30,8,6,6,70,agricultural
+47,Industrial Bio Sheet,3,35,9,5,7,60,agricultural
+48,Composite Eco Board,3,33,9,5,7,63,agricultural
+49,Reinforced Bio Panel,3,31,8,6,6,68,agricultural
+50,High Strength Eco Board,3,34,9,5,7,66,agricultural
